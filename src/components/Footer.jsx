@@ -1,11 +1,11 @@
+import { site } from '../content'
+
 export default function Footer() {
-  const year = new Date().getFullYear()
   return (
     <footer className="footer">
       <div className="container">
         <p className="footer-text">
-          &copy; {year} <a href="#hero">Prabin Adhikari</a>. Built with React &amp; Vite.
-          {' '}University of Florida · Gainesville, FL.
+          &copy; {new Date().getFullYear()} <a href="#hero">{site.name}</a> · University of Florida · Last updated {site.lastUpdated}
         </p>
       </div>
     </footer>

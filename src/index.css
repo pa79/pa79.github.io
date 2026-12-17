@@ -1172,3 +1172,107 @@ button { cursor: pointer; font-family: inherit; }
   .research-card-header { padding: 1.1rem 1.2rem; }
   .research-body-inner { padding: 0 1.2rem 1.2rem; padding-top: 1rem; }
 }
+
+/* ============================================================
+   ADDED: job market line, news, hiring cards, projects, teaching
+============================================================ */
+.hero-jobmarket {
+  display: table;
+  margin: 0 0 1rem 0;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  background: var(--gradient-gold);
+  color: var(--navy-900);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.hero-status { margin-top: 1rem; font-size: 0.82rem; color: var(--text-300); }
+
+#news { padding: 3rem 0 0; background: var(--cream); }
+.news-box {
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: var(--radius-lg);
+  padding: 1.6rem 1.8rem;
+  box-shadow: var(--shadow-xs);
+}
+.news-list { list-style: none; margin-top: 0.8rem; }
+.news-list li {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  font-size: 0.92rem;
+  color: var(--text-700);
+}
+.news-list li:first-child { border-top: none; }
+.news-date { font-weight: 600; color: var(--gold-600); font-size: 0.82rem; }
+
+#hire { padding: 2rem 0 3rem; background: var(--cream); }
+.hire-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.hire-card {
+  background: var(--navy-900);
+  color: var(--text-100);
+  border-radius: var(--radius-lg);
+  padding: 1.8rem;
+  border: 1px solid rgba(200,169,110,0.2);
+}
+.hire-card h3 { font-family: var(--font-serif); font-size: 1.3rem; color: var(--white); margin: 0.4rem 0 0.8rem; }
+.hire-jmp { font-size: 0.9rem; color: var(--text-100); line-height: 1.6; margin-bottom: 1.1rem; }
+.hire-jmp strong { color: var(--gold-400); }
+.hire-links { display: flex; flex-direction: column; gap: 0.55rem; }
+.hire-links a {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: rgba(255,255,255,0.05);
+  color: var(--gold-400);
+  font-size: 0.88rem; font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.hire-links a:hover { background: rgba(200,169,110,0.15); }
+
+.research-group { margin: 2.2rem auto 0; max-width: 860px; }
+.research-group-title {
+  font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;
+  color: var(--gold-600); margin-bottom: 0.9rem;
+}
+.research-card-jmp { border: 1.5px solid var(--gold-500); }
+
+#projects { padding: 6rem 0; background: var(--off-white); }
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.project-card {
+  display: flex; flex-direction: column;
+  padding: 1.4rem;
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.25s var(--ease);
+}
+a.project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--gold-500); }
+.project-tools { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-600); }
+.project-title { font-weight: 600; font-size: 1rem; color: var(--text-900); margin: 0.35rem 0 0.5rem; }
+.project-text { font-size: 0.88rem; color: var(--text-500); line-height: 1.55; flex: 1; }
+.project-link { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 0.9rem; font-size: 0.82rem; font-weight: 600; color: var(--navy-800); }
+.btn-icon svg { width: 15px; height: 15px; display: block; }
+
+#teaching { padding: 6rem 0; background: var(--cream); }
+.teach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.teach-col-title {
+  font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;
+  color: var(--gold-600); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(200,169,110,0.3);
+}
+.teach-item { padding: 0.75rem 0; border-bottom: 1px solid rgba(0,0,0,0.05); }
+.teach-meta { font-size: 0.75rem; color: var(--gold-600); font-weight: 600; }
+.teach-title { font-weight: 600; color: var(--text-900); font-size: 0.95rem; margin: 0.15rem 0; }
+.teach-text { font-size: 0.87rem; color: var(--text-500); line-height: 1.5; }
+
+@media (max-width: 768px) {
+  .hire-grid, .teach-grid { grid-template-columns: 1fr; }
+  .news-list li { grid-template-columns: 1fr; gap: 0.1rem; }
+  .hero-jobmarket { margin-left: 0; }
+}
