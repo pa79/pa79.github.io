@@ -195,11 +195,20 @@ export default function Story() {
                 {hasVisual && (
                   <div className="story-visual">
                     {c.photos && c.photos.length > 0 ? (
-                      <div className={`story-photos n${Math.min(c.photos.length, 2)}`}>
+                      <div className={`story-photos n${Math.min(c.photos.length, 3)}`}>
                         {c.photos.map(p => (
-                          <figure key={p.src}>
+                          <figure key={p.src} className={p.fit === 'contain' ? 'contain' : ''}>
                             <img src={p.src} alt={p.caption} loading="lazy" />
-                            {p.caption && <figcaption>{p.caption}</figcaption>}
+                            {(p.caption || p.credit) && (
+                              <figcaption>
+                                {p.caption}
+                                {p.credit && (
+                                  <span className="story-credit">
+                                    Photo: {p.creditUrl ? <a href={p.creditUrl} target="_blank" rel="noopener noreferrer">{p.credit}</a> : p.credit}
+                                  </span>
+                                )}
+                              </figcaption>
+                            )}
                           </figure>
                         ))}
                       </div>

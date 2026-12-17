@@ -52,6 +52,9 @@ because the site is public.
 
 ## 3. Replace your photo
 
+Photos from the internet: only use ones you are allowed to reuse (for example Wikimedia Commons),
+and keep their `credit` line. Most images found on Google are copyrighted.
+
 Tip for story photos: resize them to about 1400 px wide first, and remove the location data
 (on iPhone, tap Options > turn off Location before sharing).
 

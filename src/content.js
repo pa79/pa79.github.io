@@ -76,6 +76,9 @@ export const news = [
 /* ---------- MY STORY ----------
    Each chapter is one stop on the journey, shown in order.
    photos: list of images in public/story/ (leave [] for none).
+           Each photo can have a caption, a credit (shown small), and
+           fit: 'contain' for logos that should not be cropped.
+           Photos from Wikimedia Commons MUST keep their credit line.
    art: a drawn illustration when there is no photo.
         'mountains' (Himalaya and lake), 'fields' (farmland), 'plane' (flight)
 */
@@ -98,15 +101,20 @@ export const story = [
     place: 'Pokhara, Nepal',
     title: 'Growing up beneath the Annapurnas',
     text: "I am from Pokhara, a lake city in western Nepal where the Annapurna range fills the northern sky and Machhapuchhre, the Fishtail mountain, is reflected in Phewa Lake. It is home, and it is where my story starts.",
-    photos: [],
+    photos: [
+      { src: '/story/pokhara-phewa.jpg', caption: 'Machhapuchhre above Phewa Lake, Pokhara', credit: 'Jean-Marie Hullot, CC BY 2.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Phewa_lake_in_Pokhara_(16093216252).jpg' },
+      { src: '/story/pokhara-annapurna.jpg', caption: 'The Annapurna range over Pokhara', credit: 'Hymajoshi, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Tranquility_at_Elevation.jpg' },
+    ],
     art: 'mountains',
   },
   {
     when: '2015 to 2019',
     place: 'Agriculture and Forestry University, Nepal',
     title: 'Learning how food is grown',
-    text: 'I earned a B.S. in Agriculture with a Golden Jubilee Scholarship from the Government of India. My first research paper studied the economics of carp fish farming in Bara, and in my final year I taught farm financial management at a local high school.',
-    photos: [],
+    text: 'I earned a B.S. in Agriculture on a merit scholarship from Agriculture and Forestry University, with an additional Golden Jubilee Scholarship from the Government of India. My first research paper studied the economics of carp fish farming in Bara, and in my final year I taught farm financial management at a local high school.',
+    photos: [
+      { src: '/story/afu.jpg', caption: 'Agriculture and Forestry University, Nepal', credit: 'पर्वत सुबेदी, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF_%E0%A4%A4%E0%A4%A5%E0%A4%BE_%E0%A4%B5%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF.jpg' },
+    ],
     art: 'fields',
   },
   {
@@ -114,7 +122,9 @@ export const story = [
     place: 'Myagdi and across Nepal',
     title: 'Working with farmers and their data',
     text: 'I interned at the Nepal Agricultural Research Council, managed an organic farm, and then served as Agriculture Extension Officer for Annapurna Rural Municipality, advising farmers and turning production and market records into planning decisions. That work showed me how much good evidence matters.',
-    photos: [],
+    photos: [
+      { src: '/story/nepal-terraces.jpg', caption: 'Terrace farming in the hills of Nepal', credit: 'Bijay Chaurasia, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Terrace_Farming_in_Nepal_in_Rakathum_VDC-0375.jpg' },
+    ],
     art: 'fields',
   },
   {
@@ -130,7 +140,9 @@ export const story = [
     place: 'Athens, Georgia',
     title: "Master's at the University of Georgia",
     text: 'At UGA I earned an M.S. in Agricultural and Applied Economics, studying consumer preferences and market segments for flavored CBD products, and I led weekly Excel labs in agribusiness financial management.',
-    photos: [],
+    photos: [
+      { src: '/story/uga-arch.jpg', caption: 'The Arch, University of Georgia', credit: 'JJonahJackalope, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Arch,_UGA.jpg' },
+    ],
     art: '',
   },
   {
@@ -149,7 +161,9 @@ export const story = [
     place: 'University of Florida',
     title: 'Building a home away from home',
     text: 'I served as President of the Nepalese Student Association, Treasurer and Ph.D. Representative of the Agricultural Economics Graduate Student Organization, and Assistant Director of Graduate Student Affairs in UF Student Government.',
-    photos: [],
+    photos: [
+      { src: '/story/uf-century-tower.jpg', caption: 'Century Tower, University of Florida', credit: 'Kate Haskell, CC BY 2.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Century_Tower_(University_of_Florida).jpg' },
+    ],
     art: '',
   },
   {
@@ -158,7 +172,8 @@ export const story = [
     title: 'Soccer and the great outdoors',
     text: 'When I am not in the lab, you will find me on the soccer field with my team, Mustard Army, or outside exploring places like Yosemite. The mountains I grew up with still pull me outdoors.',
     photos: [
-      { src: '/story/soccer.jpg', caption: 'Game day with Mustard Army' },
+      { src: '/story/soccer-ball.jpg', caption: 'Game day', credit: 'Peter Glaser, CC0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Adidas_soccer_ball_on_a_grass_pitch_(Unsplash).jpg' },
+      { src: '/story/mustard-army-crest.png', caption: 'My team, Mustard Army', fit: 'contain' },
       { src: '/story/yosemite.jpg', caption: 'Yosemite Valley' },
     ],
     art: '',
@@ -444,6 +459,7 @@ export const awards = [
   { name: '3rd Place, IFAMA Case Study Competition', year: '2025' },
   { name: 'Ofelia Anzola Memorial Scholarship', year: '2025' },
   { name: 'Grinter Fellowship, UF Graduate School', year: '2023' },
+  { name: 'Merit Scholarship, Agriculture and Forestry University', year: '2015 to 2019' },
   { name: 'Golden Jubilee Scholarship, Government of India', year: '2015' },
 ]
 

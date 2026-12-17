@@ -1382,3 +1382,15 @@ a.project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md)
   .story-pin-label { font-size: 24px; }
   .hero-info-stat { padding: 0 0.6rem; }
 }
+
+/* story photos: three-photo layout, uncropped logos, credits */
+.story-photos.n3 { grid-template-columns: 1fr 1fr; }
+.story-photos.n3 figure:first-child { grid-column: 1 / -1; }
+.story-photos.n3 img { height: 200px; }
+.story-photos.n3 figure:first-child img { height: 240px; }
+.story-photos figure.contain { background: radial-gradient(circle, #1b2d4a 0%, #0a1628 75%); }
+.story-photos figure.contain img { object-fit: contain; padding: 1rem 1rem 2.2rem; }
+.story-photos figure.contain:hover img { transform: scale(1.04); }
+.story-credit { display: block; font-size: 0.66rem; opacity: 0.75; margin-top: 0.15rem; }
+.story-credit a { color: var(--gold-400); text-decoration: underline; }
+@media (max-width: 860px) { .story-photos.n3 { grid-template-columns: 1fr 1fr; } }
