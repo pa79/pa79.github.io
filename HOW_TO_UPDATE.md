@@ -23,6 +23,8 @@ After each change, the site republishes by itself in about 2 minutes.
 | Change the job-market line | Edit `jobMarket` in `profile` (use `''` to hide it) |
 | Update the numbers on the photo | Edit `stats` in `profile` |
 | Change the date in the footer | Edit `lastUpdated` in `site` |
+| Edit My Story | Edit the chapters in `story` (and the numbers in `storyIntro`) |
+| Add a story photo | Upload the photo to `public/story/`, then add `{ src: '/story/name.jpg', caption: '...' }` to that chapter's `photos` |
 
 Paper `type` options are `'jmp'`, `'publication'`, `'review'`, `'working'`, `'progress'`, `'presentation'`.
 
@@ -49,6 +51,10 @@ The web academic CV leaves out the reference contact table (it says "Available u
 because the site is public.
 
 ## 3. Replace your photo
+
+Tip for story photos: resize them to about 1400 px wide first, and remove the location data
+(on iPhone, tap Options > turn off Location before sharing).
+
 
 Upload a new image to `public/` named `profile.jpg` (Add file > Upload files).
 

@@ -73,6 +73,106 @@ export const news = [
   { date: '2026', text: 'Received the A.S. Herlong Scholarship and the AAEA TRUST Scholarship.' },
 ]
 
+/* ---------- MY STORY ----------
+   Each chapter is one stop on the journey, shown in order.
+   photos: list of images in public/story/ (leave [] for none).
+   art: a drawn illustration when there is no photo.
+        'mountains' (Himalaya and lake), 'fields' (farmland), 'plane' (flight)
+*/
+export const storyIntro = {
+  title: 'From the Foothills of the Himalaya to Florida',
+  subtitle: 'A journey of nearly 13,000 kilometers, three degrees, and one constant love for the outdoors.',
+  stats: [
+    { num: 13000, suffix: '', label: 'Kilometers traveled', format: true },
+    { num: 3, suffix: '', label: 'Degrees, three universities' },
+    { num: 2, suffix: '', label: 'Countries called home' },
+    { num: 90, suffix: "'", label: 'Minutes of soccer, every chance I get' },
+  ],
+  // Points on the route map, in order of travel.
+  route: ['Pokhara, Nepal', 'Athens, Georgia', 'Gainesville, Florida'],
+}
+
+export const story = [
+  {
+    when: 'Where it begins',
+    place: 'Pokhara, Nepal',
+    title: 'Growing up beneath the Annapurnas',
+    text: "I am from Pokhara, a lake city in western Nepal where the Annapurna range fills the northern sky and Machhapuchhre, the Fishtail mountain, is reflected in Phewa Lake. It is home, and it is where my story starts.",
+    photos: [],
+    art: 'mountains',
+  },
+  {
+    when: '2015 to 2019',
+    place: 'Agriculture and Forestry University, Nepal',
+    title: 'Learning how food is grown',
+    text: 'I earned a B.S. in Agriculture with a Golden Jubilee Scholarship from the Government of India. My first research paper studied the economics of carp fish farming in Bara, and in my final year I taught farm financial management at a local high school.',
+    photos: [],
+    art: 'fields',
+  },
+  {
+    when: '2019 to 2021',
+    place: 'Myagdi and across Nepal',
+    title: 'Working with farmers and their data',
+    text: 'I interned at the Nepal Agricultural Research Council, managed an organic farm, and then served as Agriculture Extension Officer for Annapurna Rural Municipality, advising farmers and turning production and market records into planning decisions. That work showed me how much good evidence matters.',
+    photos: [],
+    art: 'fields',
+  },
+  {
+    when: '2021',
+    place: 'Nepal to the United States',
+    title: 'A 13,000 kilometer leap',
+    text: 'I packed my bags and flew halfway around the world to begin graduate school in the United States, trading the Himalaya for the American South.',
+    photos: [],
+    art: 'plane',
+  },
+  {
+    when: '2021 to 2023',
+    place: 'Athens, Georgia',
+    title: "Master's at the University of Georgia",
+    text: 'At UGA I earned an M.S. in Agricultural and Applied Economics, studying consumer preferences and market segments for flavored CBD products, and I led weekly Excel labs in agribusiness financial management.',
+    photos: [],
+    art: '',
+  },
+  {
+    when: '2023 to now',
+    place: 'Gainesville, Florida',
+    title: 'Ph.D. at the University of Florida',
+    text: 'At UF I run neuroeconomic experiments with EEG and eye tracking, link NielsenIQ purchases from more than 60,000 households to weather data, and study how marketing and policy shape food choices. Along the way came a paper accepted at JARE, a first place case study win, second place in the USDA-AMS Data Visualization Challenge, and the Ofelia Anzola and A.S. Herlong scholarships.',
+    photos: [
+      { src: '/story/presenting.jpg', caption: 'Presenting the U.S. Food Hub Infrastructure Gap Index' },
+      { src: '/story/scholarship.jpg', caption: 'Ofelia Anzola Memorial Scholarship, UF/IFAS' },
+    ],
+    art: '',
+  },
+  {
+    when: 'Community',
+    place: 'University of Florida',
+    title: 'Building a home away from home',
+    text: 'I served as President of the Nepalese Student Association, Treasurer and Ph.D. Representative of the Agricultural Economics Graduate Student Organization, and Assistant Director of Graduate Student Affairs in UF Student Government.',
+    photos: [],
+    art: '',
+  },
+  {
+    when: 'Off the clock',
+    place: 'On the field and on the trail',
+    title: 'Soccer and the great outdoors',
+    text: 'When I am not in the lab, you will find me on the soccer field with my team, Mustard Army, or outside exploring places like Yosemite. The mountains I grew up with still pull me outdoors.',
+    photos: [
+      { src: '/story/soccer.jpg', caption: 'Game day with Mustard Army' },
+      { src: '/story/yosemite.jpg', caption: 'Yosemite Valley' },
+    ],
+    art: '',
+  },
+  {
+    when: '2027',
+    place: "What's next",
+    title: 'The next chapter',
+    text: 'I am on the 2026-27 job market for academic and industry roles where experiments, data, and economics can help people make better choices and markets work better.',
+    photos: [],
+    art: '',
+  },
+]
+
 /* ---------- ABOUT ---------- */
 export const about = {
   heading: 'Economist. Experimentalist. Data Scientist.',
@@ -298,7 +398,13 @@ export const experience = [
     bullets: ['Analyzed production and market data to inform local planning and policy decisions'],
   },
   {
-    period: 'Dec 2019 to Feb 2020',
+    period: 'Jul 2019 to Dec 2019',
+    title: 'Farm Manager',
+    org: 'Firfirey Organics, Nepal',
+    bullets: ['Managed production planning, labor, and logistics for organic vegetable operations'],
+  },
+  {
+    period: 'Jan 2019 to Jun 2019',
     title: 'Research Intern',
     org: 'Nepal Agricultural Research Council',
     bullets: ['Field data collection, statistical analysis, and report preparation'],

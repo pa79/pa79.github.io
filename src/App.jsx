@@ -3,6 +3,7 @@ import Hero from './components/Hero'
 import News from './components/News'
 import Hire from './components/Hire'
 import About from './components/About'
+import Story from './components/Story'
 import Research from './components/Research'
 import Projects from './components/Projects'
 import CVSection from './components/CVSection'
@@ -21,6 +22,7 @@ export default function App() {
         <News />
         <Hire />
         <About />
+        <Story />
         <Research />
         <Projects />
         <CVSection />
